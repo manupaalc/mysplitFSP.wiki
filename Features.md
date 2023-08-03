@@ -10,21 +10,21 @@ mySplit, a SplitWise clone, is a social tool to keep track of bills and other ex
 * Users can't use app unless logged in
 
 ## Feature 3: Friending - CRUD (2 days)
-*Users can request friendship to another user
-*User can handle friendship requests from other users
+* Users can request friendship to another user
+* User can handle friendship requests from other users
 
 ## Feature 4: Bills - CRUD (2 days)
-*User can add a bill to an existing group
-*User can delete a bill posted by him/her
-*User can edit information about a bill posted by him/her
+* User can add a bill to an existing group
+* User can delete a bill posted by him/her
+* User can edit information about a bill posted by him/her
 
 ## Feature 5: Transaction History (2 days)
-*User can retrieve the transaction history about an account
-*User can check bill details in any of the bills in the transaction history
+* User can retrieve the transaction history about an account
+* User can check bill details in any of the bills in the transaction history
 
 ## Feature 6: Comments - CRUD (1 day)
-*User can comment on own expenses
-*User can comment on expenses he was shared
-*User can delete own comments
+* User can comment on own expenses
+* User can comment on expenses he was shared
+* User can delete own comments
 
 ## Feature 7: Readme (0.5 day)

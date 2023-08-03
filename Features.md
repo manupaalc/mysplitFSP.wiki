@@ -1,6 +1,6 @@
 # Feature List
 
-mySplit, a SplitWise clone, is a social tool to keep track of bills and other expenses share for 2 or more individuals and to enforce its evenly payment.
+mySplit, a SplitWise clone, is a social tool to keep track of bills and other expenses shared for 2 or more individuals and to enforce its evenly payment.
 
 ## Feature 1: Hosting
 

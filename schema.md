@@ -51,8 +51,8 @@
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
 | payer_id        | string        | not null, indexed, foreign key |
-| image_url       | string        | not null                       |
 | relationship_id | string        | not null, indexed, foreign key |
+| image_url       | string        |                                |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `payer_id` references `users`

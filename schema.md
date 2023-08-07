@@ -53,6 +53,7 @@
 | payer_id        | string        | not null, indexed, foreign key |
 | relationship_id | string        | not null, indexed, foreign key |
 | image_url       | string        |                                |
+| name            | string        |                                |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `payer_id` references `users`

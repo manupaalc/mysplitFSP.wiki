@@ -9,9 +9,9 @@ mySplit, a SplitWise clone, is a social tool to keep track of bills and other ex
 * Users can use a demo login to try the site
 * Users can't use app unless logged in
 
-## Feature 3: Friending - CRUD (2 days)
-* Users can request friendship to another user
-* User can handle friendship requests from other users
+## Feature 3: Relationships - CRUD (2 days)
+* Users can create relationships with other users (minimum one more)
+* Users can exit relationships
 
 ## Feature 4: Bills - CRUD (2 days)
 * User can add a bill to an existing group
@@ -19,7 +19,7 @@ mySplit, a SplitWise clone, is a social tool to keep track of bills and other ex
 * User can edit information about a bill posted by him/her
 
 ## Feature 5: Transaction History (2 days)
-* User can retrieve the transaction history about an account
+* User can retrieve the transaction history about a relationship
 * User can check bill details in any of the bills in the transaction history
 
 ## Feature 6: Comments - CRUD (1 day)

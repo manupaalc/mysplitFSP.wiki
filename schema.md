@@ -7,6 +7,7 @@
 | id               | bigint        | not null, primary key     |
 | username         | string        | not null, indexed, unique |
 | email            | string        | not null, indexed, unique |
+| image_url        | string        | not null                  |
 | password_diggest | string        | not null                  |
 | session_token    | string        | not null, indexed, unique |
 | created_at       | datetime      | not null                  |

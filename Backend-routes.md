@@ -1,2 +1,2 @@
 # HTML
-* `GET /´ ´ StaticPagesController#root`
+* `GET /` ` StaticPagesController#root`

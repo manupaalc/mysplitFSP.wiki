@@ -1,2 +1,0 @@
-# HTML
-* `GET /` - ` StaticPagesController#FrontendIndex`

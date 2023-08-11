@@ -1,8 +1,9 @@
 Welcome to mySplit wiki!
 
-mySplit live
+
 
 # mySplit Design Documents
+mySplit live
 * [Features](https://github.com/manupaalc/mysplitFSP/wiki/Features)
 * [Schema](https://github.com/manupaalc/mysplitFSP/wiki/Schema)
 * [Sample State](https://github.com/manupaalc/mysplitFSP/wiki/Sample-State)

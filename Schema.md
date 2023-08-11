@@ -15,7 +15,8 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many: :relationships`
-* `has_many: :bills`
+* `has_many: :expenses`
+* `has_many: :expenses_splits`
 * `has_many: :comments`
 * `has_many: :friends`
 
@@ -46,7 +47,7 @@
 
 
 
-### bills
+### expenses
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
@@ -60,13 +61,13 @@
 * `relationship_id` references `relationships`
 * `belongs_to: :relationship`
 * `belongs_to: :payer`
-* `has_many: :created_debts`
+* `has_many: :expense_splits`
 * `has_many: :comments`
 
 
 
 
-### created_debts
+### expense_split
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
@@ -76,8 +77,8 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `debtor_id` references `users`
-* `bill_id` references `bills`
-* `belongs_to: :bill`
+* `bill_id` references `expenses`
+* `belongs_to: :expense`
 * `belongs_to: :debtor`
 * index on `[:bill_id, :debtor_id], unique: true`
 

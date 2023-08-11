@@ -18,3 +18,6 @@
 
 
 ### comments
+* `POST /api/comments` - comment a bill
+* `PATCH` - edit a comment
+* `DELETE` - delete a comment

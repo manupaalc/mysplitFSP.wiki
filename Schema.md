@@ -7,7 +7,6 @@
 | id               | bigint        | not null, primary key     |
 | username         | string        | not null, indexed, unique |
 | email            | string        | not null, indexed, unique |
-| image_url        | string        | not null                  |
 | password_diggest | string        | not null                  |
 | session_token    | string        | not null, indexed, unique |
 | created_at       | datetime      | not null                  |
@@ -34,8 +33,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          | 
-| relationship_id | string        | not null, indexed, foreign key | 
-| user_id         | string        | not null, indexed, foreign key | 
+| relationship_id | bigint        | not null, indexed, foreign key | 
+| user_id         | bigint        | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       | 
 | updated_at      | datetime      | not null                       |  
 * index on `[:relationship_id, :user_id], unique: true`
@@ -50,9 +49,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
-| payer_id        | string        | not null, indexed, foreign key |
-| relationship_id | string        | not null, indexed, foreign key |
-| image_url       | string        |                                |
+| payer_id        | bigint        | not null, indexed, foreign key |
+| relationship_id | bigint        | not null, indexed, foreign key |
 | name            | string        |                                |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
@@ -70,8 +68,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
-| bill_id         | string        | not null, indexed, foreign key |
-| debtor_id       | string        | not null, indexed, foreign key |
+| bill_id         | bigint        | not null, indexed, foreign key |
+| debtor_id       | bigint        | not null, indexed, foreign key |
 | amount          | integer       | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
@@ -85,8 +83,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
-| bill_id         | string        | not null, indexed, foreign key |
-| user_id         | string        | not null, indexed, foreign key |
+| bill_id         | bigint        | not null, indexed, foreign key |
+| user_id         | bigint        | not null, indexed, foreign key |
 | body            | string        | not null                       |
 | updated_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |

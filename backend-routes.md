@@ -19,5 +19,5 @@
 
 ### comments
 * `POST /api/comments` - comment a bill
-* `PATCH` - edit a comment
-* `DELETE` - delete a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - delete a comment

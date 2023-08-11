@@ -4,23 +4,19 @@
         users: {
             1: {
                 id: 11,
-                username: "pepe",
-                imgUrl: "https://upload.wikimedia.org/wikipedia/en/3/38/An_image_of_the_character_Mike_Wheeler_%28portrayed_by_Finn_Wolfhard%29_from_season_3_of_the_Netflix_series_%22Stranger_Things%22.png"
+                username: "pepe"
             },
             2: {
                 id: 11,
-                username: "paco",
-                imgUrl: "https://resizing.flixster.com/AGYWRjQq-v8jxaYa0HOCzZuLorI=/300x300/v2/https://flxt.tmsimg.com/assets/p7608_v_v9_aa.jpg"
+                username: "paco"
             },
             3: {
                 id: 3,
-                username: "mike",
-                imgUrl: "https://cdn.phttps://upload.wikimedia.org/wikipedia/en/9/9a/Pep%C3%A9_Le_Pew.svgixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
+                username: "mike"
             },
             3: {
                 id: 4,
-                username: "jaun",
-                imgUrl: "https://cdn.https://static.wikia.nocookie.net/mamarre-estudios-espanol/images/a/a3/FB_IMG_1596591789564.jpg/revision/latest?cb=20200806023457&path-prefix=es://upload.wikimedia.org/wikipedia/en/9/9a/Pep%C3%A9_Le_Pew.svgixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
+                username: "juan"
             }
         },
         relationships: {
@@ -58,14 +54,15 @@
                 payer_id: 1,
                 relationship_id: 1,
                 name: "lunch"
-                image_url: "https://static.wikia.nocookie.net/p__/images/f/f3/Bill_schoolhouse_rock.png/revision/latest?cb=20161029171330&path-prefix=protagonist"
+                amount: 40,50
+
             },
             2: {
-                id: 1,
+                id: 2,
                 payer_id: 2,
                 relationship_id: 1,
                 name: "supermarket"
-                image_url: null
+                amount: 11,30
             }
         },
         created_debts:{

@@ -18,13 +18,15 @@ mySplit, a SplitWise clone, is a social tool to keep track of bills and other ex
 * User can delete a bill posted by him/her
 * User can edit information about a bill posted by him/her
 
-## Feature 5: Transaction History (2 days)
-* User can retrieve the transaction history about a relationship
-* User can check bill details in any of the bills in the transaction history
-
-## Feature 6: Comments - CRUD (1 day)
+## Feature 5: Comments - CRUD (1 day)
 * User can comment on own expenses
 * User can comment on expenses he was shared
 * User can delete own comments
+
+## Feature 6: Transaction History (2 days)
+* User can retrieve the transaction history about a relationship
+* User can check bill details in any of the bills in the transaction history
+
+
 
 ## Feature 7: Readme (0.5 day)

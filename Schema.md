@@ -52,6 +52,7 @@
 | payer_id        | bigint        | not null, indexed, foreign key |
 | relationship_id | bigint        | not null, indexed, foreign key |
 | name            | string        |                                |
+| amount          | float         | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `payer_id` references `users`
@@ -70,7 +71,7 @@
 | id              | bigint        | not null, primary key          |
 | bill_id         | bigint        | not null, indexed, foreign key |
 | debtor_id       | bigint        | not null, indexed, foreign key |
-| amount          | integer       | not null                       |
+| amount          | float         | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `debtor_id` references `users`

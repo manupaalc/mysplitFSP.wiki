@@ -16,7 +16,8 @@
 * index on `session_token, unique: true`
 * `has_many: :relationships`
 * `has_many: :bills`
-* `has_many: comments`
+* `has_many: :comments`
+* `has_many: :friends`
 
 ### relationships
 | **column name** | **data type** | **details**                    |
@@ -94,5 +95,17 @@
 * `belongs_to: :bill`
 * `belongs_to: :debtor`
 * index on `[:bill_id, :user_id], unique: true`
+### friends
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | bigint        | not null, primary key          |
+| user_id         | bigint        | not null, indexed, foreign key |
+| friend_id       | bigint        | not null, indexed, foreign key |
+| pending         | boolean       | not null                       |
+| updated_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+* `friend_id` references `bills`
+* `user_id` references `users`
+* `belongs_to: :user`
 
 

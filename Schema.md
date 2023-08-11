@@ -107,6 +107,6 @@
 * `friend_id` references `bills`
 * `user_id` references `users`
 * `belongs_to: :user`
-* index on `[friend_id, user_id], unique: true`
+* index on `[:friend_id, :user_id], unique: true`
 
 

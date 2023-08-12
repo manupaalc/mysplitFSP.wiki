@@ -14,7 +14,18 @@
 * `DELETE /api/session` - log out
 
 
-### bills
+
+
+### expenses
+* `GET /api/expenses` -get all the expenses
+* `POST /api/expenses` - create new expense
+* `PATCH /api/expenses/:id`- edit an existing expense
+* `DELETE /api/expenses/id` - delete an existing expense
+
+### expenseSplits
+* `POST /api/expenseSplit` - create new expense
+* `PATCH /api/expenseSplit/:id`- edit an existing expense
+* `DELETE /api/expenseSplit/:id` - delete an existing expense
 
 
 ### comments

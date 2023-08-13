@@ -14,13 +14,13 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_many: :relationships`
+* `has_many: :groups`
 * `has_many: :expenses`
 * `has_many: :expenses_splits`
 * `has_many: :comments`
 * `has_many: :friends`
 
-### relationships
+### groups
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
@@ -31,18 +31,18 @@
 * `has_many: :bills`
 * `has_many: :users`
 
-### relationship_users
+### group_users
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          | 
-| relationship_id | bigint        | not null, indexed, foreign key | 
+| group_id        | bigint        | not null, indexed, foreign key | 
 | user_id         | bigint        | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       | 
 | updated_at      | datetime      | not null                       |  
-* index on `[:relationship_id, :user_id], unique: true`
-* `relationship_id` references `relationships`
+* index on `[:group_id, :user_id], unique: true`
+* `group_id` references `groups`
 * `user_id` references `users`
-* `belongs_to: :relationship`
+* `belongs_to: :group`
 * `belongs_to: :user`
 
 
@@ -52,14 +52,14 @@
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
 | payer_id        | bigint        | not null, indexed, foreign key |
-| relationship_id | bigint        | not null, indexed, foreign key |
+| group_id        | bigint        | not null, indexed, foreign key |
 | name            | string        |                                |
 | amount          | float         | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `payer_id` references `users`
-* `relationship_id` references `relationships`
-* `belongs_to: :relationship`
+* `group_id` references `groups`
+* `belongs_to: :group`
 * `belongs_to: :payer`
 * `has_many: :expense_splits`
 * `has_many: :comments`

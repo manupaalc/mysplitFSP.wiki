@@ -19,7 +19,7 @@
                 username: "juan"
             }
         },
-        relationships: {
+        groups: {
             1: {
                 id: 1,
                 name: "sf flat",
@@ -31,20 +31,20 @@
                 description: "sharing the expenses of the business trips to hawaii"
             }
         },
-        relationshipsUsers: {
+        groupUsers: {
             1: {
                 id: 1, 
-                relationship_id: 1,
+                group_id: 1,
                 user_id: 1
             },
             2: {
                 id: 2,
-                relationship_id: 1,
+                group_id: 1,
                 user_id: 2
             },
             3: {
                 id: 3,
-                relationship_id: 1,
+                group_id: 1,
                 user_id: 4
             }
         },
@@ -52,7 +52,7 @@
             1:{
                 id: 1,
                 payer_id: 1,
-                relationship_id: 1,
+                group_id: 1,
                 name: "lunch"
                 amount: 40,50
 
@@ -60,7 +60,7 @@
             2: {
                 id: 2,
                 payer_id: 2,
-                relationship_id: 1,
+                group_id: 1,
                 name: "supermarket"
                 amount: 11,30
             }

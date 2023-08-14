@@ -94,7 +94,7 @@
 * `expense_id` references `expenses`
 * `user_id` references `users`
 * `belongs_to: :expense`
-* `belongs_to: :debtor`
+* `belongs_to: :user`
 * index on `[:expense_id, :user_id], unique: true`
 ### friends
 | **column name** | **data type** | **details**                    |

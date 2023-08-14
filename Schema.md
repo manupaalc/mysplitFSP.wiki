@@ -89,7 +89,7 @@
 | expense_id      | bigint        | not null, indexed, foreign key |
 | user_id         | bigint        | not null, indexed, foreign key |
 | body            | string        | not null                       |
-| updated_at      | datetime      | not null                       |
+| created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `expense_id` references `expenses`
 * `user_id` references `users`

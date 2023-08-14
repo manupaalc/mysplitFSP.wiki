@@ -31,7 +31,7 @@
                 description: "sharing the expenses of the business trips to hawaii"
             }
         },
-        groupsUsers: {
+        groupUsers: {
             1: {
                 id: 1, 
                 group_id: 1,

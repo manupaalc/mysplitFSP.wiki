@@ -2,12 +2,12 @@
 {
     entities: {
         users: {
-            1: {
-                id: 11,
+            1 : {
+                id: 1,
                 username: "pepe"
-            },
+                },
             2: {
-                id: 11,
+                id: 2,
                 username: "paco"
             },
             3: {
@@ -16,7 +16,7 @@
             },
             3: {
                 id: 4,
-                username: "juan"
+                username: "jaun"
             }
         },
         groups: {
@@ -31,7 +31,7 @@
                 description: "sharing the expenses of the business trips to hawaii"
             }
         },
-        groupUsers: {
+        groupsUsers: {
             1: {
                 id: 1, 
                 group_id: 1,
@@ -48,33 +48,30 @@
                 user_id: 4
             }
         },
-        bills: {
+        expenses: {
             1:{
                 id: 1,
                 payer_id: 1,
                 group_id: 1,
                 name: "lunch"
-                amount: 40,50
-
             },
             2: {
-                id: 2,
+                id: 1,
                 payer_id: 2,
                 group_id: 1,
                 name: "supermarket"
-                amount: 11,30
             }
         },
-        created_debts:{
+        expenseSplits:{
             1: {
                 id: 1,
-                bill_id: 2,
+                expense_id: 2,
                 debtor_id: 1,
                 amount: 5.65
             },
             1: {
                 id: 1,
-                bill_id: 2,
+                expense_id: 2,
                 debtor_id: 4,
                 amount: 5.65
             },
@@ -82,9 +79,21 @@
         comments: {
             1: {
                 id: 1,
-                bill_id: 1, 
+                expense_id: 1, 
                 user_id: 4,
                 body: "I thought this was on you lol"
+            }
+        },
+        friends:{
+            1:{
+                id: 1,
+                user_id: 1,
+                friend_id: 2
+            },
+            2:{
+                id: 2,
+                user_id: 1,
+                friend_id: 3
             }
         }
     },

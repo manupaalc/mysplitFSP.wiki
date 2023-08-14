@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 * `has_many: :groups`
 * `has_many: :expenses`
-* `has_many: :expenses_splits`
+* `has_many: :expense_splits`
 * `has_many: :comments`
 * `has_many: :friends`
 
@@ -28,7 +28,7 @@
 | description     | string        |                                |           
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-* `has_many: :bills`
+* `has_many: :expenses`
 * `has_many: :users`
 
 ### group_users
@@ -71,31 +71,31 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
-| bill_id         | bigint        | not null, indexed, foreign key |
+| expense_id      | bigint        | not null, indexed, foreign key |
 | debtor_id       | bigint        | not null, indexed, foreign key |
 | amount          | float         | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * `debtor_id` references `users`
-* `bill_id` references `expenses`
+* `expense_id` references `expenses`
 * `belongs_to: :expense`
 * `belongs_to: :debtor`
-* index on `[:bill_id, :debtor_id], unique: true`
+* index on `[:expense_id, :debtor_id], unique: true`
 
 ### comments
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | bigint        | not null, primary key          |
-| bill_id         | bigint        | not null, indexed, foreign key |
+| expense_id      | bigint        | not null, indexed, foreign key |
 | user_id         | bigint        | not null, indexed, foreign key |
 | body            | string        | not null                       |
 | updated_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-* `bill_id` references `bills`
+* `expense_id` references `expenses`
 * `user_id` references `users`
-* `belongs_to: :bill`
+* `belongs_to: :expense`
 * `belongs_to: :debtor`
-* index on `[:bill_id, :user_id], unique: true`
+* index on `[:expense_id, :user_id], unique: true`
 ### friends
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -105,7 +105,7 @@
 | pending         | boolean       | not null                       |
 | updated_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-* `friend_id` references `bills`
+* `friend_id` references `users`
 * `user_id` references `users`
 * `belongs_to: :user`
 * index on `[:friend_id, :user_id], unique: true`
